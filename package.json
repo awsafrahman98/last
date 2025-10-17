@@ -1,0 +1,14 @@
+{
+  "name": "bangla-genius-discord-bot",
+  "version": "1.0.0",
+  "description": "A smart, funny, and bilingual (Bangla/English) Discord bot powered by the Gemini API.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^3.3.2"
+  }
+}
